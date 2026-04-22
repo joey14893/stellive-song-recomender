@@ -1,14 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stel-Live Cover Song Recommendation</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="container">
+        <h1>Stel-Live Cover Song Recommendation</h1>
+        
+        <div class="filter-group">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="kanna">Kanna</button>
+            <button data-filter="uni">Uni</button>
+            <button data-filter="hina">Hina</button>
+            <button data-filter="mashiro">Mashiro</button>
+            <button data-filter="lize">Lize</button>
+            <button data-filter="tabi">Tabi</button>
+            <button data-filter="kaede">Kaede</button>
+            <button data-filter="tsumugi">Tsumugi</button>
+        </div>
+
+        <button id="recommendBtn">Get a Song!</button>
+        <div id="songContainer"></div>
+    </div>
+    <script type="module" src="main.js"></script>
 </body>
 </html>
